@@ -66,3 +66,10 @@ Bottom line: no public source names the supplier, SoC, RAM, storage, OS or kerne
 | No ANATEL certificate for Chery, CAOA, Desay SV, Autolink, Yuanfeng, Hangsheng, Joyson or Foryou automotive modules found through web search. The SCH/Mosaico search is a form-based app that search engines do not index | https://sistemas.anatel.gov.br/mosaico/sch/publicView/listarProdutosHomologados.xhtml | MEDIUM (that web search finds none) | Query it by hand, or use the ANATEL open-data "produtos certificados" CSV (needs approval: download size) |
 | ANATEL numbers on Mercado Livre Tiggo 5X listings (157402012620, 193272312523) belong to AFTERMARKET Android units, not the factory head unit | https://produto.mercadolivre.com.br/MLB-2940727951-central-multimidia-chery-tiggo-5x-android-9-_JM | HIGH (aftermarket) | Not relevant; avoid confusion |
 | No FCC ID / ISED / CMIIT record found for a Chery/OMODA head unit (Chery does not sell in the US) | web search only | LOW | FCC is unlikely to help |
+
+## 5. Owner observations
+
+| Date | Observation | Source | Confidence | Relevance |
+|---|---|---|---|---|
+| 2026-11-16 | Settings > "Versão do sistema": Software 02.04.00, Hardware 1.2.0 | Owner photo of head unit screen (model year UNKNOWN, 2026 Pro assumed) | HIGH | Baseline firmware/board revision; track across updates |
+| 2026-11-16 | Custom Chery HMI (side dock: voice assistant, media, phone, home); no Android/kernel/SoC info exposed on this screen | Same photo | HIGH | Underlying OS hidden; need other non-invasive leads |
