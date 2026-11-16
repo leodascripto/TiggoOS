@@ -17,3 +17,7 @@ dumps/
 # Local, host-specific notes
 CLAUDE.local.md
 .claude/
+
+# Python envs
+.venv/
+__pycache__/
