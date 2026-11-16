@@ -73,3 +73,4 @@ Bottom line: no public source names the supplier, SoC, RAM, storage, OS or kerne
 |---|---|---|---|---|
 | 2026-11-16 | Settings > "Versão do sistema": Software 02.04.00, Hardware 1.2.0 | Owner photo of head unit screen (model year UNKNOWN, 2026 Pro assumed) | HIGH | Baseline firmware/board revision; track across updates |
 | 2026-11-16 | Custom Chery HMI (side dock: voice assistant, media, phone, home); no Android/kernel/SoC info exposed on this screen | Same photo | HIGH | Underlying OS hidden; need other non-invasive leads |
+| 2026-11-16 | Head unit settings expose no license/open-source list and no Wi-Fi MAC/BSSID | Owner check on the unit | MEDIUM | Leads 1-2 of the owner checklist are dead ends on this firmware |
