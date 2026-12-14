@@ -62,7 +62,7 @@ PARALLEL_MAKE = "-j $THREADS"
 DISTRO_FEATURES:append = " wayland opengl"
 PACKAGECONFIG:append:pn-qemu-system-native = " sdl"
 INHERIT += "rm_work"
-BB_DISKMON_DIRS = "STOPTASKS,\${TMPDIR},5G,100K STOPTASKS,\${DL_DIR},5G,100K ABORT,\${TMPDIR},1G,10K"
+BB_DISKMON_DIRS = "STOPTASKS,\${TMPDIR},5G,100K STOPTASKS,\${DL_DIR},5G,100K HALT,\${TMPDIR},1G,10K"
 CONF_VERSION = "2"
 EOF
   bitbake-layers show-layers
