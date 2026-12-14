@@ -1,0 +1,5 @@
+#!/bin/sh
+# Start the TiggoOS HMI on Weston. Usage: tiggoos-hmi [--scale=1.0]
+export QT_QPA_PLATFORM=wayland
+export XDG_RUNTIME_DIR=${XDG_RUNTIME_DIR:-/run/user/0}
+exec qml /usr/share/tiggoos-hmi/Launcher.qml -- "$@"

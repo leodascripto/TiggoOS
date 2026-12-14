@@ -20,6 +20,9 @@ Talk to the user in Brazilian Portuguese. Code and docs in English.
 - Vehicle: research/vehicle-hardware/hardware-inventory.md
 - Platforms: research/operating-systems/platform-comparison.md
 - Plan: docs/research-plan.md, docs/roadmap.md
+- Android Auto app: android-auto/ (JDK 17 + ~/Android/Sdk; `./gradlew assembleDebug`)
+- HMI: prototypes/hmi (PySide6 venv), packaged for Yocto by yocto/meta-tiggoos
+- Yocto: `scripts/yocto-setup.sh fetch|configure|build|run` (Scarthgap, qemux86-64)
 - Decisions: decisions/NNNN-title.md (ADR format)
 
 ## Build storage
