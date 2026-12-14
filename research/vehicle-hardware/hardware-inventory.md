@@ -79,3 +79,24 @@ Bottom line: no public source names the supplier, SoC, RAM, storage, OS or kerne
 | 2026-12-14 | AA wireless TLS cert: O=Chery_Automobile_Co_Ltd, L/ST=Anhui Province, C=CN | Same | HIGH | Projection stack certified under Chery itself |
 | 2026-12-14 | Wireless AA hotspot on 5 GHz (5745 MHz, ch 149); BSSID is locally administered (random) | Same | HIGH | Wi-Fi 5 GHz capable radio |
 | 2026-12-14 | Bluetooth MAC OUI 30:4A:C4 = Barrot Technology Co.,Ltd (Beijing), block registered 2025-06-03; Wi-Fi BSSID uses same OUI with local bit set | Phone bonded-device list + https://maclookup.app/macaddress/304AC4 | MEDIUM | BT (likely BT/Wi-Fi combo) module vendor: Barrot. Points to a cost-optimized Chinese chipset; main SoC still UNKNOWN |
+
+## 6. Cloudrive22ym research (2026-12-14)
+
+Web search (EN/ZH/RU/PT). Result: main SoC still UNKNOWN. No public page found that contains the string "Cloudrive22ym".
+
+| Finding | Source | Confidence | Relevance |
+|---|---|---|---|
+| Exact string "Cloudrive22ym" / "Cloudrive22" not indexed anywhere (search engines, GitHub AA projects, XDA, 4pda, drive2) | WebSearch, 2026-12-14 (zero hits) | HIGH (absence) | No AA compatibility list or log leaks it; must be identified from the unit itself |
+| "Cloudrive" (智云互联) is Chery's own long-running infotainment/connectivity brand (Cloudrive 2.0 with iFlytek voice on Arrizo 5, then Tiggo 3X), later folded into the "Lion/雄狮" stack | https://www.autohome.com.cn/news/202101/1099885.html ; https://www.ifanr.com/1011910 | MEDIUM | Confirms "Cloudrive" is a Chery software/platform name, not a Tier-1 or SoC name; "22ym" reads as 2022 model-year platform |
+| Community video lists "CheryLink/Qdrive/Cloudrive" for a Tiggo 2 firmware update (Android 9 mirroring) | https://www.youtube.com/watch?v=Zc2CpiuV_7A (title only; page not fetchable) | LOW | Cloudrive naming spans low-cost Chery export units (other model, not assumed) |
+| Omoda 5 adopted SemiDrive X9 series SoC (vendor announcement; variant/market not stated) | https://www.marklines.com/en/news/272418 | MEDIUM | Other model, NOT assumed for 5X Pro |
+| Tiggo 7 PLUS PHEV (China, Lion 5.0) uses Qualcomm SA8155 | https://www.autohome.com.cn/news/202208/1259551.html ; https://autonews.gasgoo.com/articles/news/chery-to-put-tiggo-7-plus-tiggo-8-pro-phevs-onto-market-soon-70022466 | MEDIUM | Other model/market, NOT assumed; Lion 5.0 UI differs from Cloudrive branding |
+| Philippines: Tiggo 2/5x/8 used "QD Link" (no AA) while Tiggo 7 Pro got AA via dealer software update (2021) | https://carguide.ph/2021/10/android-auto-connectivity-now-standard.html ; https://www.autodeal.com.ph/articles/car-news-philippines/chery-tiggo-7-pro-now-available-android-auto-connectivity | MEDIUM | Export units share a software-updatable platform; no SoC named |
+| CAOA Chery says Tiggo 5X 2026 Pro got a NEW multimedia unit with a "more powerful processor" (chip not named) | https://autopapo.com.br/noticia/caoa-chery-tiggo-5x-2026/ | MEDIUM | Our unit is that 2026 unit; the Barrot OUI block (registered 2025-06-03, sec. 5) fits a 2025+ hardware revision |
+| Barrot = BT/Wi-Fi stack + module vendor for automotive; partner of Qualcomm, NXP, MTK; turnkey cockpit kit runs on Snapdragon 8155/8255/8295/8397 with QCA6688/6698/6787/6797, Infineon CYW88570/89570, NXP AW690/692/693, MediaTek 7925/7927 modules | https://www.embedded-world.de/en/exhibitors/barrot-technology-coltd-2460770/digital-cockpit-wireless-turnkey-solution-2445179 ; https://dev007.embeddedcomputing.com/application/industrial/industrial-iot/the-road-to-embedded-world-barrot-expands-bluetooth-connectivity-with-automotive-iot-and-industrial-breakthroughs | MEDIUM | Barrot OUI identifies the radio/module vendor only; it does NOT pin the SoC |
+| Barrot stack claims integration with SoCs from Qualcomm, MTK, Telechips, Allwinner, Rockchip, SiEngine, SemiDrive, Autochips, ARK and others | Same embeddedcomputing.com article | MEDIUM | All three earlier leads (SA8155P, SemiDrive X9, AutoChips AC8015) remain compatible with a Barrot radio; no discrimination possible from OUI |
+| No teardown, firmware package name, or Anatel record naming the 5X Pro head unit SoC found | Searches incl. Anatel/caoachery.com.br | HIGH (absence) | |
+
+Interpretation (not evidence): 1920x720 panel + H.264 1080p60 + 5 GHz wireless AA fits any of the three candidates; a cost-optimized 2026 refresh with a Barrot module makes AC8015/SemiDrive X9-class more plausible than SA8155P, but this is UNVERIFIED.
+
+Best next lead: Anatel SCH certificate search for the head unit's radio module (holder CAOA/Chery, or Barrot), whose test report/photos usually show the board; or read the unit label/part number behind the dash during any service visit. Non-invasive alternative: Bluetooth/Wi-Fi device-info strings or the AA "vehicle" fields beyond what is already logged.
