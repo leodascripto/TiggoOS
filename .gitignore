@@ -21,3 +21,6 @@ CLAUDE.local.md
 # Python envs
 .venv/
 __pycache__/
+
+# Raw captures (may contain personal data)
+captures/
