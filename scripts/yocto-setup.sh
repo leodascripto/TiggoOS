@@ -11,7 +11,7 @@
 # Storage: put YOCTO_ROOT on a big disk (>= 120 GB free). Threads are capped by default
 # so other workloads on the host keep running.
 set -euo pipefail
-YOCTO_ROOT=${YOCTO_ROOT:-/mnt/dados/tiggoos-yocto}
+YOCTO_ROOT=${YOCTO_ROOT:-$HOME/tiggoos-yocto}   # override to a big disk
 THREADS=${THREADS:-4}
 BRANCH=scarthgap
 QT_BRANCH=6.8
