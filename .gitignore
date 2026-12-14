@@ -24,3 +24,9 @@ __pycache__/
 
 # Raw captures (may contain personal data)
 captures/
+
+# Android
+android-auto/.gradle/
+android-auto/**/build/
+android-auto/local.properties
+*.apk

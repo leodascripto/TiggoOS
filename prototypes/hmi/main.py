@@ -30,6 +30,10 @@ def main() -> int:
     ap.add_argument("--profile", choices=PROFILES, default="10in")
     ap.add_argument("--scale", type=float, default=0.6, help="window scale on the host screen")
     ap.add_argument("--screenshot", help="render, save PNG and exit")
+    ap.add_argument("--screen", default="home",
+                    choices=["home", "media", "phone", "maps", "car", "settings"])
+    ap.add_argument("--theme", default="auto", choices=["auto", "day", "night"])
+    ap.add_argument("--static", action="store_true", help="disable the drive-cycle simulation")
     args = ap.parse_args()
 
     w, h, cluster = PROFILES[args.profile]
@@ -37,6 +41,7 @@ def main() -> int:
     engine = QQmlApplicationEngine()
     engine.setInitialProperties({
         "designWidth": w, "designHeight": h, "hasCluster": cluster, "uiScale": args.scale,
+        "startScreen": args.screen, "startTheme": args.theme, "simulate": not args.static,
     })
     engine.load(QUrl.fromLocalFile(str(Path(__file__).with_name("Main.qml"))))
     if not engine.rootObjects():
