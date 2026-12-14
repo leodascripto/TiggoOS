@@ -14,6 +14,7 @@ Method: phone's own Android Auto state (`scripts/hu-capture.sh`, read-only). Not
 | 10, 17 | Advertised, no events yet | LOW (meaning unconfirmed) | Needs a driving session |
 | Not advertised | compass, RPM, odometer, fuel, HVAC, doors, tire pressure, GPS/IMU to phone | HIGH (absent from list) | Phone uses its own GPS; no deep vehicle data via AA |
 | Keys | 84 SEARCH (voice), 87 NEXT, 88 PREV, 126 PLAY, 127 PAUSE, 65537 (AA-specific, UNKNOWN) | HIGH | Steering wheel/media keys mapped; call keys go via Bluetooth HFP |
+| Volume keys | Not forwarded to the phone (0 AA input events while pressed); handled by the head unit amplifier | MEDIUM | Normal AA behavior; volume control lives in the HU/MCU |
 | Touch | touchscreenType 2, no rotary/dpad/touchpad, has search button | MEDIUM (type mapping) | Touch-only HMI |
 | Audio | MEDIA and GUIDANCE streams 48 kHz; mic 16 kHz | HIGH | Separate nav-prompt channel (ducking) |
 
