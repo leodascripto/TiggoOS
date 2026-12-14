@@ -45,12 +45,13 @@ fetch)
   du -sh "$YOCTO_ROOT/layers"
   ;;
 configure)
+  need_host_tools
   cd "$YOCTO_ROOT"
   set +u; source layers/poky/oe-init-build-env build >/dev/null; set -u
   for l in meta-openembedded/meta-oe meta-openembedded/meta-python meta-qt6; do
-    bitbake-layers add-layer "$YOCTO_ROOT/layers/$l" >/dev/null
+    bitbake-layers add-layer "$YOCTO_ROOT/layers/$l"
   done
-  bitbake-layers add-layer "$REPO_DIR/yocto/meta-tiggoos" >/dev/null
+  bitbake-layers add-layer "$REPO_DIR/yocto/meta-tiggoos"
   cat > conf/local.conf <<EOF
 MACHINE ?= "qemux86-64"
 DISTRO ?= "poky"
