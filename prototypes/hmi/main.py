@@ -20,7 +20,7 @@ from PySide6.QtQuick import QQuickWindow  # noqa: F401  registers QQuickWindow t
 
 PROFILES = {
     # name: (width, height, has_cluster)
-    "10in": (1920, 720, False),  # 10.25" head unit, 2026 Pro (resolution UNKNOWN, common 1920x720)
+    "10in": (1920, 720, False),  # 10.25" head unit, 2026 Pro: 1920x720 @ 240 dpi CONFIRMED via Android Auto
     "20in": (3840, 720, True),   # 20.5" cluster + infotainment, 2027 (resolution UNKNOWN, assumed 2x 1920x720)
 }
 
