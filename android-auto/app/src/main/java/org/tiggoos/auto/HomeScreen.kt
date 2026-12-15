@@ -9,11 +9,22 @@ import androidx.car.app.model.ListTemplate
 import androidx.car.app.model.Row
 import androidx.car.app.model.Template
 import androidx.core.graphics.drawable.IconCompat
+import org.tiggoos.auto.assistant.Assistant
+import org.tiggoos.auto.assistant.AssistantScreen
 
-class HomeScreen(carContext: CarContext) : Screen(carContext) {
+class HomeScreen(carContext: CarContext, private val assistant: Assistant) : Screen(carContext) {
 
     override fun onGetTemplate(): Template {
         val items = ItemList.Builder()
+            .addItem(
+                Row.Builder()
+                    .setTitle(carContext.getString(R.string.assistant_title))
+                    .addText(carContext.getString(R.string.assistant_home_text))
+                    .setImage(icon(R.drawable.ic_mic))
+                    .setBrowsable(true)
+                    .setOnClickListener { screenManager.push(AssistantScreen(assistant)) }
+                    .build()
+            )
             .addItem(
                 Row.Builder()
                     .setTitle("Vehicle")

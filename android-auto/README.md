@@ -26,3 +26,7 @@ Desk testing without the car: Android Auto Desktop Head Unit (SDK Manager > SDK 
 - Category: IOT (development). Publishing on Google Play requires an approved category and review.
 - Host validator allows all hosts in this development build; restrict it before any release.
 - What each field shows on the Tiggo 5X Pro is still to be tested ("not provided by this car" is a valid result).
+
+## Assistant (optional)
+The app can be paired with a self-hosted voice assistant on your own network and act as its car screen and
+car-data agent. See [docs/assistant-protocol.md](../docs/assistant-protocol.md).

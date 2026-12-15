@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The paired brain is plain ws:// on the home LAN or a private overlay (Tailscale).
+     AssistantConfig.isPrivateWsUrl() refuses any public address before a connection is made. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

@@ -1,4 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">TiggoOS</string>
+
+    <string name="assistant_title">Assistant</string>
+    <string name="assistant_home_text">Talk to your home assistant</string>
+    <string name="assistant_screen_name">Car</string>
+    <string name="assistant_talk">Talk</string>
+    <string name="assistant_hint">Tap Talk and ask something.</string>
+    <string name="assistant_listening">Listening…</string>
+    <string name="assistant_thinking">Thinking…</string>
+    <string name="assistant_connecting">Connecting to the assistant…</string>
+    <string name="assistant_offline">Assistant out of reach (home Wi-Fi or Tailscale needed).</string>
+    <string name="assistant_not_paired">Not paired. Open the pairing link on the phone.</string>
+    <string name="assistant_not_heard">I did not catch that.</string>
+    <string name="assistant_mic_denied">Microphone permission denied.</string>
+    <string name="assistant_no_recognizer">No speech recognizer on this phone.</string>
+
+    <string name="pair_title">Pair assistant</string>
+    <string name="pair_message">Connect TiggoOS in the car to \"%1$s\" at %2$s?</string>
+    <string name="pair_ok">Pair</string>
+    <string name="pair_done">Assistant paired.</string>
+    <string name="pair_invalid">Invalid pairing link (only private addresses are accepted).</string>
+
+    <string name="car_label">CAR</string>
+    <string name="car_speed">Speed</string>
+    <string name="car_fuel">Fuel</string>
+    <string name="car_range">Range</string>
+    <string name="car_odometer">Odometer</string>
+    <string name="car_say_speed">You are at %1$s km/h.</string>
+    <string name="car_say_speed_na">The car is not reporting speed right now.</string>
+    <string name="car_say_fuel">The tank is at %1$s percent.</string>
+    <string name="car_say_range">Range of about %1$s km.</string>
+    <string name="car_say_fuel_low">Fuel is low.</string>
+    <string name="car_say_fuel_na">This car does not share the fuel level with apps.</string>
+    <string name="car_say_odometer">The odometer reads %1$s km.</string>
+    <string name="car_say_odometer_na">This car does not share the odometer with apps.</string>
+    <string name="car_gear_na">Android Auto does not share the gear with apps.</string>
 </resources>

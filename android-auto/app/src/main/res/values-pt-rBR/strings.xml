@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="assistant_title">Assistente</string>
+    <string name="assistant_home_text">Fale com o seu assistente de casa</string>
+    <string name="assistant_screen_name">Carro</string>
+    <string name="assistant_talk">Falar</string>
+    <string name="assistant_hint">Toque em Falar e pergunte.</string>
+    <string name="assistant_listening">Ouvindo…</string>
+    <string name="assistant_thinking">Pensando…</string>
+    <string name="assistant_connecting">Conectando ao assistente…</string>
+    <string name="assistant_offline">Assistente fora de alcance (precisa do Wi-Fi de casa ou do Tailscale).</string>
+    <string name="assistant_not_paired">Não pareado. Abra o link de pareamento no celular.</string>
+    <string name="assistant_not_heard">Não entendi.</string>
+    <string name="assistant_mic_denied">Permissão do microfone negada.</string>
+    <string name="assistant_no_recognizer">Este celular não tem reconhecimento de voz.</string>
+
+    <string name="pair_title">Parear assistente</string>
+    <string name="pair_message">Conectar o TiggoOS do carro a \"%1$s\" em %2$s?</string>
+    <string name="pair_ok">Parear</string>
+    <string name="pair_done">Assistente pareado.</string>
+    <string name="pair_invalid">Link de pareamento inválido (só endereços privados).</string>
+
+    <string name="car_label">CARRO</string>
+    <string name="car_speed">Velocidade</string>
+    <string name="car_fuel">Combustível</string>
+    <string name="car_range">Autonomia</string>
+    <string name="car_odometer">Hodômetro</string>
+    <string name="car_say_speed">Você está a %1$s km/h.</string>
+    <string name="car_say_speed_na">O carro não está informando a velocidade agora.</string>
+    <string name="car_say_fuel">O tanque está com %1$s por cento.</string>
+    <string name="car_say_range">Autonomia de uns %1$s km.</string>
+    <string name="car_say_fuel_low">O combustível está baixo.</string>
+    <string name="car_say_fuel_na">Este carro não passa o nível de combustível para os apps.</string>
+    <string name="car_say_odometer">O hodômetro marca %1$s km.</string>
+    <string name="car_say_odometer_na">Este carro não passa o hodômetro para os apps.</string>
+    <string name="car_gear_na">O Android Auto não passa a marcha para os apps.</string>
+</resources>
