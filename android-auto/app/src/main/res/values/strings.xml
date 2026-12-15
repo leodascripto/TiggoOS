@@ -36,4 +36,10 @@
     <string name="car_say_odometer">The odometer reads %1$s km.</string>
     <string name="car_say_odometer_na">This car does not share the odometer with apps.</string>
     <string name="car_gear_na">Android Auto does not share the gear with apps.</string>
+    <string name="notif_channel">Car</string>
+    <string name="notif_fuel_title">Fuel</string>
+    <string name="notif_fuel_none">No fuel reading yet: it arrives on the next Android Auto trip, if the car shares it.</string>
+    <string name="notif_read_at">Read %1$s.</string>
+    <string name="phone_paired">Assistant paired: %1$s. Open TiggoOS in Android Auto.</string>
+    <string name="phone_send_fuel">Send fuel to phone and watch</string>
 </resources>

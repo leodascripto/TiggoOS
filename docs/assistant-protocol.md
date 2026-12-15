@@ -34,3 +34,10 @@ answered as unavailable, never estimated.
 - Away from home the brain is reachable only through a private overlay such as Tailscale on both ends.
 - Gear is not exposed by the Android Auto app API (the head unit sends it to Android Auto itself, see
   research/drivers/vehicle-bus.md).
+
+## Car notifications
+The app keeps the last fuel/range/odometer reading and posts it as a phone notification when fuel turns low and
+when the Android Auto session ends. Smartwatches that mirror phone notifications show it too (enable TiggoOS in
+the watch app). Resend on demand: `adb shell am start -a android.intent.action.VIEW -d tiggoos://notify/fuel org.tiggoos.auto`
+or the button on the phone screen. To keep the UI and voice in Portuguese on a phone set to another language:
+`adb shell cmd locale set-app-locales org.tiggoos.auto --locales pt-BR`.

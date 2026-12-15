@@ -34,4 +34,10 @@
     <string name="car_say_odometer">O hodômetro marca %1$s km.</string>
     <string name="car_say_odometer_na">Este carro não passa o hodômetro para os apps.</string>
     <string name="car_gear_na">O Android Auto não passa a marcha para os apps.</string>
+    <string name="notif_channel">Carro</string>
+    <string name="notif_fuel_title">Combustível</string>
+    <string name="notif_fuel_none">Ainda sem leitura do combustível: ela chega na próxima viagem com Android Auto, se o carro repassar.</string>
+    <string name="notif_read_at">Lido %1$s.</string>
+    <string name="phone_paired">Assistente pareado: %1$s. Abra o TiggoOS no Android Auto.</string>
+    <string name="phone_send_fuel">Mandar combustível para o celular e o relógio</string>
 </resources>

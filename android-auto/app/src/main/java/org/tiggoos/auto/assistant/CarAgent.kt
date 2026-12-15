@@ -33,11 +33,17 @@ class CarAgent(private val ctx: CarContext) {
 
     private val speedL = OnCarDataAvailableListener<Speed> { s -> speedKmh = s.displaySpeedMetersPerSecond.ok()?.times(3.6f) }
     private val energyL = OnCarDataAvailableListener<EnergyLevel> { e ->
+        val wasLow = fuelLow == true
         fuelPct = e.fuelPercent.ok()
         rangeKm = e.rangeRemainingMeters.ok()?.div(1000f)
         fuelLow = e.energyIsLow.ok()
+        CarNotifier.remember(ctx, fuelPct, rangeKm, null)
+        if (fuelLow == true && !wasLow) CarNotifier.notifyFuel(ctx, low = true)
     }
-    private val mileageL = OnCarDataAvailableListener<Mileage> { m -> odometerKm = m.odometerMeters.ok()?.div(1000f) }
+    private val mileageL = OnCarDataAvailableListener<Mileage> { m ->
+        odometerKm = m.odometerMeters.ok()?.div(1000f)
+        CarNotifier.remember(ctx, null, null, odometerKm)
+    }
 
     fun start() {
         val i = info ?: return
@@ -47,6 +53,8 @@ class CarAgent(private val ctx: CarContext) {
     }
 
     fun stop() {
+        // end of the trip: leave the last fuel reading on the phone and watch
+        if (fuelPct != null) CarNotifier.notifyFuel(ctx, low = fuelLow == true)
         val i = info ?: return
         runCatching { i.removeSpeedListener(speedL) }
         runCatching { i.removeEnergyLevelListener(energyL) }
